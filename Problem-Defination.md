@@ -63,5 +63,5 @@
 
 
 
-Design a fixed semi automatic vending machine which should be user friendly and should be able to deliver products accurately taking coins as input
+
  
