@@ -25,4 +25,20 @@ vending machine
 3.| machine should accept coin as mode of payments
 4.| machine should use electricity power as a source
 5.| machine should be user friendlly
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Design a fixed semi automatic vending machine which should be user friendly and should be able to deliver products accurately taking coins as input
  
