@@ -6,7 +6,7 @@ vending machine
 1.|what should be the size of the device|3x3x3 feet||yes|
 2.| whether it should be automatic manual or semi automatic  |semi automatic |yes||
 3.| what should be its weight| less than 10kg||yes 
-4.| whether it should be portable or fixed| fixed||yes|
+4.| whether it should be portable or fixed| fixed|yes|
 5.|what is your maximum budget | 4000||yes|
 6.| what should be its storing capacity| 10 items||yes|
 7.|what it should accept as mode of payment |coins |yes|
@@ -16,6 +16,13 @@ vending machine
 11.| what should be its power source| electricity |yes|
 12.| What other feature do you want| it should alert after delivering the product|||yes|
 
-## 1.3 Identifying Client's Objectives
-
+## 1.2 Identifying Client's Objectives
+### table- Objectives identified
+|sl.no.| Objectives|
+|------|-----------|
+1.| machine should be semi automatic
+2.| machine should be fixed
+3.| machine should accept coin as mode of payments
+4.| machine should use electricity power as a source
+5.| machine should be user friendlly
  
