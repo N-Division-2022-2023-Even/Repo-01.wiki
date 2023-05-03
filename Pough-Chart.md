@@ -1,5 +1,5 @@
 ## Pough Chart.
-|Design Objectives| Weights| Spring Mechanism| Conveyer Mechanism| Rolling Cylinder Mechanism| Concept 4|
+|Design Objectives| Weights| Spring Mechanism| Conveyer Belt Mechanism| Rolling Cylinder Mechanism| Concept 4|
 |-----------------|--------|----------------|--------------------|--------------------------|----------|
 |Safety|5| + | 0 | datum | + |
 |Easy To Use|4| ++ | - | datum | + |
