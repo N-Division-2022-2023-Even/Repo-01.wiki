@@ -5,7 +5,7 @@
 |Easy To Use|4| 0 | 0 | datum | + |
 |Portability|3| - | - | datum | -- |
 |Power consumption|2| + | 0 | datum | -- |
-|Cost|4| + | + | datum | + |
+|Cost|4| + | 0 | datum | 0 |
 |Maintainence|3| ++ | 0 | datum | -- |
 |Efficiency|5| + | + | datum | ++ |
-|Total| | 22 | 11 | 0 | 7 |
+|Total| | 22 | 7 | 0 | 3 |
