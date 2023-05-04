@@ -3,9 +3,9 @@
 |-----------------|--------|----------------|--------------------|--------------------------|----------|
 |Safety|5| + | + | datum | + |
 |Easy To Use|4| ++ | - | datum | + |
-|Portability|3| + | 0 | datum | -- |
+|Portability|3| - | - | datum | -- |
 |Power consumption|2| + | 0 | datum | -- |
 |Cost|4| + | + | datum | + |
 |Maintainence|3| ++ | 0 | datum | -- |
 |Efficiency|5| + | + | datum | ++ |
-|Total| | 33 | 10 | 0 | 7 |
+|Total| | 30 | 7 | 0 | 7 |
