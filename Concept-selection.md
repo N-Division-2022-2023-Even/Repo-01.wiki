@@ -8,4 +8,4 @@
 |Cost|4| + | 0 | datum | -- |
 |Maintainence|3| ++ | 0 | datum | -- |
 |Efficiency|5| + | + | datum | + |
-|Total| | 20 | 5 | 0 | 7 |
+|Total| | 20 | 5 | 0 | 8 |
